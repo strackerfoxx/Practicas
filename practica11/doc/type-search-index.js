@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"AnalisisCarga"},{"p":"<Unnamed>","l":"CentroDistribucion"},{"p":"<Unnamed>","l":"Dia"},{"p":"<Unnamed>","l":"PruebaDistribucion"},{"p":"<Unnamed>","l":"ReporteCentro"},{"p":"<Unnamed>","l":"RutaReparto"}];updateSearchResults();
